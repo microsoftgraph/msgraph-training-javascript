@@ -14,7 +14,7 @@
   "devDependencies": {
     "@tony.ganchev/eslint-plugin-header": "^3.4.4",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.2"
   },
